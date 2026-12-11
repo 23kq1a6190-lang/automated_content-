@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+content_agent.db
+media/*.png
+media/*.mp3
